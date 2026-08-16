@@ -44,10 +44,6 @@ coverage/
 *.tsbuildinfo
 .vite/
 
-# Lockfiles (uncomment if you don't want to commit them)
-package-lock.json
+# Ignore other package manager lockfiles (we use npm)
 yarn.lock
 pnpm-lock.yaml
-# package-lock.json
-# yarn.lock
-# pnpm-lock.yaml
